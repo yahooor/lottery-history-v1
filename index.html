@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>开奖历史查询</title>
+<meta name="description" content="六合彩历史开奖信息展示（演示数据），纯信息查询，不提供投注、赔率、预测功能。">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>开奖历史查询</h1>
+  <p class="subtitle">历史开奖信息展示 · 纯信息查询</p>
+  <nav class="tabs" role="tablist" aria-label="栏目切换">
+    <button class="tab is-active" role="tab" aria-selected="true" data-tab="hongkong">香港码</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="macau">澳门码</button>
+  </nav>
+</header>
+
+<main class="container">
+  <!-- 香港码 -->
+  <section id="panel-hongkong" class="panel is-active" role="tabpanel">
+    <div class="demo-banner" role="note">演示数据：本栏目当前使用模拟数据进行页面开发，不是真实开奖结果。</div>
+    <p id="hk-status" class="status">正在加载数据…</p>
+    <div id="hk-warning" class="data-warning" role="alert" hidden></div>
+    <div id="hk-empty" class="empty-box" hidden>
+      <p class="empty-text">暂无开奖数据。</p>
+    </div>
+    <div id="hk-list" class="draw-list"></div>
+
+    <div id="hk-stats">
+      <h2 class="section-title">最近 10 期号码频次统计</h2>
+      <h3 class="section-subtitle">正选号码出现次数（按号码排列）</h3>
+      <div id="hk-freq-main" class="freq-grid"></div>
+      <h3 class="section-subtitle">特别号码出现次数（单独统计）</h3>
+      <div id="hk-freq-special" class="freq-grid"></div>
+    </div>
+  </section>
+
+  <!-- 澳门码 -->
+  <section id="panel-macau" class="panel" role="tabpanel" hidden>
+    <div class="empty-box">
+      <p class="empty-text">当前暂无可提供的合法授权数据源，暂不提供开奖数据。</p>
+      <p class="empty-note">后续接入合法授权数据源后，本栏目将通过独立 JSON 文件加载展示。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>本页面为纯信息展示，不提供投注、赔率、预测、下注或博彩交易功能。</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
